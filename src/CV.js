@@ -31,8 +31,8 @@ function CV(){
             <div className="App">
                 <Container className='mx-auto'>
                     <Worker workerUrl="https://unpkg.com/pdfjs-dist@2.6.347/build/pdf.worker.min.js"></Worker>
-                    <Col xs={12} lg={8} className='mx-auto'>
-                    <Viewer fileUrl="/CV-Elhamdadi-2022-Sep-17.pdf" defaultScale={SpecialZoomLevel.PageWidth} />    
+                    <Col className='mx-auto'>
+                    <Viewer fileUrl="/CV_Hamza_Elhamdadi.pdf" defaultScale={SpecialZoomLevel.PageWidth} />    
                     </Col>
                     
                 </Container>

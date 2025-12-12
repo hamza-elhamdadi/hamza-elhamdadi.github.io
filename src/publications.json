@@ -1,6 +1,17 @@
 [
     {
         "key": "paper5",
+        "paperName": "VisTrust: a Multidimensional Framework and Empirical Study of Trust in Data Visualizations",
+        "img": "/visTrust_teaser.png",
+        "altText": "A flowchart with three boxes aligned horizontally. The box on the left is labelled Individual Characteristics and has an arrow pointing from it to the box in the middle. The box in the middle is divided in half vertically with the left section labelled Cognitive Trust and the right section labelled Affective Trust, and horizontally with the top section labelled Trust in Vis and the bottom section labelled Trust in Data. The top left quadrant of the middle box contains the trust antecedents Clarity, Accuracy, and Usability related to cognitive trust in the visualization. The top right quadrant contains the trust antecedents Aesthetic Cues and Benevolence & Ethics relating to Affective trust in the visualization. The bottom left quadrant contains the trust antecedents Accuracy, Currency, Coverage, and Clarity relating to Cognitive Trust in the underlying data. The bottom right quadrant contains the trust antecedents Affective Cues and Benevolence & Ethics relating to Affective Trust in the underlying data. The middle box has an arrow pointing from it to the box on the right. The box on the right is labelled Behavioral Outcome.",
+        "authors": "Hamza Elhamdadi, Adam Stefkovics, Johanna Beyer, Eric Moerth, Cindy Xiong Bearfield, Carolina Nobre",
+        "abstract": "Trust is an essential aspect of data visualization, as it plays a crucial role in the interpretation and decision-making processes of users. While research in social sciences outlines the multi-dimensional factors that can play a role in trust formation, most data visualization trust researchers employ a single-item scale to measure trust. We address this gap by proposing a comprehensive, multidimensional conceptualization and operationalization of trust in visualization. We do this by applying general theories of trust from social sciences, as well as synthesizing and extending earlier work and factors identified by studies in the visualization field. We apply a two-dimensional approach to trust in visualization, to distinguish between cognitive and affective elements, as well as between visualization and data-specific trust antecedents. We use our framework to design and run a large crowd-sourced study to quantify the role of visual complexity in establishing trust in science visualizations. Our study provides empirical evidence for several aspects of our proposed theoretical framework, most notably the impact of cognition, affective responses, and individual differences when establishing trust in visualizations.   ",
+        "venue": "IEEE VIS, 2023",
+        "link": "https://arxiv.org/pdf/2309.16915.pdf",
+        "tagType": "conference-tag"
+    },
+    {
+        "key": "paper5",
         "paperName": "How Do We Measure Trust in Visual Data Communication?",
         "img": "/measuring_trust_teaser.png",
         "altText": "An icon of a person holding money in the middle left of the image labeled trustor. Two arrows pointing from the trustor to the top right and bottom right of the image. An icon of a person labeled Trustee 1 in the top right. An icon of a person labeled Trustee 2 in the bottom right.",

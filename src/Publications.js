@@ -17,7 +17,7 @@ import React from 'react';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css';
 
-import cards from './publications.json'
+import cards from './publications.json';
 
 function createCard(data){
     return <Card key={data.key} className='project' >
@@ -26,7 +26,7 @@ function createCard(data){
     <Card.Body className='bckgrnd cardbodytext text-left'>
         <p><b>{data.authors}</b></p>
         <h6>Abstract:</h6>
-        <p>{data.abstract}</p>
+        <p>{data.abstract.slice(0,150)}... Read More</p>
         <h6>Venue: {data.venue}</h6>
         <a href={data.link} target='_' className="bckgrnd stretched-link"></a>
         <p className={`tags ${data.tagType}`}></p>
@@ -50,7 +50,7 @@ function Publications(){
             <div className="App">
                 <Container className='mx-auto' style={{color: '#7050a0'}}>
                     <Row>
-                    <Col xs={12} lg={8} className='mx-auto'>
+                    <Col xs={12} sm={12} md={8} lg={8} xl={8} xxl={8} className='mx-auto'>
                     {cards.map(createCard)}
                     </Col>
                     </Row>
