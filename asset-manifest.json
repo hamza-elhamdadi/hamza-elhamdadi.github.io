@@ -1,17 +1,17 @@
 {
   "files": {
     "main.css": "/static/css/main.dfec52fa.css",
-    "main.js": "/static/js/main.ef5ed61a.js",
+    "main.js": "/static/js/main.16a17cc5.js",
     "static/js/691.49ae605b.chunk.js": "/static/js/691.49ae605b.chunk.js",
     "static/media/pdf.worker.min.mjs": "/static/media/pdf.worker.min.6d00edd4a7dcc30cb960.mjs",
     "static/media/HAMZAELHAMDADI.png": "/static/media/HAMZAELHAMDADI.5ba01376c70472cd8826.png",
     "index.html": "/index.html",
     "main.dfec52fa.css.map": "/static/css/main.dfec52fa.css.map",
-    "main.ef5ed61a.js.map": "/static/js/main.ef5ed61a.js.map",
+    "main.16a17cc5.js.map": "/static/js/main.16a17cc5.js.map",
     "691.49ae605b.chunk.js.map": "/static/js/691.49ae605b.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.dfec52fa.css",
-    "static/js/main.ef5ed61a.js"
+    "static/js/main.16a17cc5.js"
   ]
 }
